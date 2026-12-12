@@ -1,0 +1,8 @@
+{
+  "scope": "任意位数带符号十进制整数，逐位乘法，内存随位数线性增长，时间与两操作数长度之积成正比。",
+  "domain": "−8 至 8 的乘积及附加非法字符，用机器整数核对。",
+  "mutant": [
+    "    if negative != minus && (count > 1 || digits[0] != 0) { out.push('-'); }",
+    "    if negative == minus && (count > 1 || digits[0] != 0) { out.push('-'); }"
+  ]
+}
