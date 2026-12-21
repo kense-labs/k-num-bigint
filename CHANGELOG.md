@@ -2,6 +2,14 @@
 
 All notable changes to `k-num-bigint` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `compare_big`, `add_big`, `sub_big`, `negate_big`, and `abs_big` for signed arbitrary-precision decimal integers.
+
+### Changed
+- Added zero-allocation `u64`/`i64` fast paths for small inputs in `multiply_big`, `add_big`, and `sub_big`.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification

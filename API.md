@@ -3,8 +3,13 @@
 建议导入名为 `num_bigint`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-multiply_big(input, options) -> Result
-bigint_diagnostic(error) -> Diagnostic
+multiply_big(a, b, out) -> bool
+add_big(a, b, out) -> bool
+sub_big(a, b, out) -> bool
+compare_big(a, b, out) -> bool
+negate_big(a, out) -> bool
+abs_big(a, out) -> bool
+bigint_diagnostic(s) -> const u8[:]
 ```
 
 | 契约 | 含义 |

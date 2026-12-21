@@ -1,6 +1,6 @@
 package {
     name = "num_bigint"
-    version = "0.2.2"
+    version = "0.3.0"
     license = "MIT"
     edition = "2026"
     description = "K0162 K 任意精度整数 (基础库 / 精确数值)"
