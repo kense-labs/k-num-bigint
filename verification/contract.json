@@ -2,7 +2,14 @@
   "scope": "任意位数带符号十进制整数，逐位乘法，内存随位数线性增长，时间与两操作数长度之积成正比。",
   "domain": "−8 至 8 的乘积及附加非法字符，用机器整数核对。",
   "mutant": [
-    "    if negative != minus && (count > 1 || digits[0] != 0) { out.push('-'); }",
-    "    if negative == minus && (count > 1 || digits[0] != 0) { out.push('-'); }"
-  ]
+    "if negative != minus { out.push('-'); }",
+    "if negative == minus { out.push('-'); }"
+  ],
+  "verifiedBounds": {
+    "full": 618,
+    "prefix": 617,
+    "previousFull": 578,
+    "previousSource": "d8e1ae5bd49a1ba267afaa7bc0b30d0f414cb3d0",
+    "preservedRowsSha256": "2883eafb4cb08deb322a51f655e4f70095ce5756277c369b242884deb2bcb6ae"
+  }
 }
